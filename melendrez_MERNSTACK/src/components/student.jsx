@@ -1,10 +1,22 @@
-function student({name, age, section}) {
+import Students from '../data/students.json';
+import StudentCard from './StudentCard';
+
+export default function Student() {
   return(
     <div>
-        <p>Name: {name}</p>
-        <p>Age: {age}</p>
-        <p>Section: {section}</p>
+        {Students.map((student) => (
+              <StudentCard 
+                key={student.id} 
+                id={student.id}
+                name={student.name}
+                studentno={student.studentno}
+                section={student.section}
+                course={student.course}
+                year={student.year}
+                email={student.email}
+                contactno={student.contactno}
+              />
+          ))}
     </div>
   );
-}
-export default student;
+};

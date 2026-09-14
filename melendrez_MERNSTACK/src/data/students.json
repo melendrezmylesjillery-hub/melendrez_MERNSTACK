@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Myles Jillery Melendrez",
+        "studentno": "2023-00001",
+        "section": "3-1",
+        "course": "BSIT",
+        "year": "3rd Year",
+        "email": "myles.melendrez@example.com",
+        "contactno": "09123456789"
+    },
+
+    {
+        "id": 2,
+        "name": "Kim Dela Cerna",
+        "studentno": "2023-00002",
+        "section": "3-1",
+        "course": "BSIT",
+        "year": "3rd Year",
+        "email": "kim.dela.cerna@example.com",
+        "contactno": "09123456788"
+    }
+]

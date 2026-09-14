@@ -1,15 +1,21 @@
-import Student from './components/student.jsx';
-function App() {
-  return(
-    <div>
-      <Student name="Myles Jillery Melendrez" 
-      age={20} 
-      section="BSIT 3-1" /> 
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Home from './pages/Home.jsx';
+import Students from './pages/Students.jsx';
+import StudentDetails from './pages/StudentDetails.jsx';
+import Navbar from './components/Navbar.jsx';
 
-      <Student name="Kim Dela Cerna"
-      age={20}
-      section="BSIT 3-1" />
-    </div>
-  )
+export default function App() {
+  return (
+    <Router>
+      <Navbar />
+
+      <div>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/student" element={<Students />} />
+          <Route path="/student/:id" element={<StudentDetails />} />
+        </Routes>
+      </div>
+    </Router>
+  );
 }
-export default App;
